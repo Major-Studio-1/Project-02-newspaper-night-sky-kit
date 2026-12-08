@@ -1,0 +1,5 @@
+# Made by mcp/tools/export_pack.py and the kit: re-makeable, never committed or put on the site.
+packs/*/
+deliveries/
+.cache/
+__pycache__/

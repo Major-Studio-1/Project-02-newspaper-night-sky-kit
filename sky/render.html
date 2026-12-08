@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Night sky</title>
+<!-- One sky filling the window, its attributes from the address (render.html?src=sky.json&view=orbit&years=1776).
+     The headless renderer (render.mjs) photographs this page; it also opens in any browser. -->
+<style>html,body{margin:0;height:100%;background:transparent}night-sky{position:fixed;inset:0;width:100%;height:100%;aspect-ratio:auto}</style>
+<script type="module" src="nightsky-sky.js"></script>
+</head>
+<body>
+<script type="module">
+const sky = document.createElement('night-sky');
+for (const [k, v] of new URLSearchParams(location.search)) sky.setAttribute(k, v);
+if (!sky.hasAttribute('interactive')) sky.setAttribute('interactive', 'on');
+document.body.append(sky);
+</script>
+</body>
+</html>

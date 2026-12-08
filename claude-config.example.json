@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "nightsky": {
+      "command": "python",
+      "args": ["/path/to/the/kit/server.py"],
+      "env": {"NIGHTSKY_DELIVERIES": "/path/to/a/folder/for/deliveries"}
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+ "_note": "The credit every delivery carries. Set by the owner on 7 December 2026: the name Haolong; CC BY 4.0 for the data and figures, MIT for the code (LICENSE and LICENSE-DATA.md beside this file).",
+ "project": "Newspaper Night Sky",
+ "site": "https://newspapers.icare.love/",
+ "site_short": "newspapers.icare.love",
+ "credit_name": "Haolong",
+ "licence_short": "CC BY 4.0",
+ "licence_data": {"name": "CC-BY-4.0", "title": "Creative Commons Attribution 4.0 International (data and figures)", "path": "https://creativecommons.org/licenses/by/4.0/"},
+ "licence_code": {"name": "MIT", "title": "MIT License (code)", "path": "https://opensource.org/license/mit"},
+ "terms": "Free to use for anything of your own. When you publish anything made with it, credit Newspaper Night Sky and Haolong as below (CC BY 4.0).",
+ "line": "Newspaper Night Sky · newspapers.icare.love · Haolong · CC BY 4.0",
+ "data_line": "Data: Library of Congress, Chronicling America; Smithsonian Revolution Crossroads dataset (Hugging Face, CC0)",
+ "cite": "Haolong. Newspaper Night Sky ({figure_or_slice}, made {date} from data release v{release}). https://newspapers.icare.love/. CC BY 4.0. Built on: Revolution Crossroads Project Team (2025). Chronicling America: Historic American Newspapers 1770-1810 [Data set]. Hugging Face. https://doi.org/10.57967/hf/6526 (from the Library of Congress, Chronicling America).",
+ "upstream": [
+  {"title": "Chronicling America: Historic American Newspapers", "publisher": "Library of Congress", "path": "https://www.loc.gov/collections/chronicling-america/",
+   "rights": "The Library of Congress believes that the newspapers in Chronicling America are in the public domain or have no known copyright restrictions (quoted in the dataset card below; the Library's own rights page could not be read on 7 December 2026)."},
+  {"title": "Chronicling America: Historic American Newspapers 1770-1810 (loc_chronicling_america_1770-1810)", "publisher": "Smithsonian Institution, Office of Digital & Innovation, for Revolution Crossroads",
+   "path": "https://huggingface.co/datasets/RevolutionCrossroads/loc_chronicling_america_1770-1810", "doi": "10.57967/hf/6526", "license": "CC0-1.0",
+   "revision": "0b97906ad32e269376872934820357fc333151d8",
+   "cite": "Revolution Crossroads Project Team. (2025). Chronicling America: Historic American Newspapers 1770-1810 [Data set]. Hugging Face. https://doi.org/10.57967/hf/6526",
+   "rights": "Dataset card, 7 December 2026: licence cc0-1.0 in its header, 'Public domain' in its text."}
+ ]
+}
